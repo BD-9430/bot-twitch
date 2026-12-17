@@ -1,0 +1,30 @@
+{
+  "month": "2026-12",
+  "viewers": {
+    "testtopuser": {
+      "username": "testtopuser",
+      "displayName": "TestTopUser",
+      "messages": 1,
+      "watchMinutes": 0,
+      "lurkMinutes": 0,
+      "subs": 1,
+      "giftSubs": 0,
+      "bits": 500,
+      "raids": 0,
+      "raidViewers": 0
+    },
+    "testraid": {
+      "username": "testraid",
+      "displayName": "TestRaid",
+      "messages": 0,
+      "watchMinutes": 0,
+      "lurkMinutes": 0,
+      "subs": 0,
+      "giftSubs": 0,
+      "bits": 0,
+      "raids": 1,
+      "raidViewers": 50
+    }
+  },
+  "vipList": []
+}

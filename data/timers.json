@@ -1,0 +1,12 @@
+{
+  "reseaux": {
+    "id": "reseaux",
+    "message": "📢 Pensez à suivre la chaîne en cliquant sur le cœur et rejoignez notre Discord avec !discord !",
+    "enabled": true
+  },
+  "socials": {
+    "id": "socials",
+    "message": "N'hésitez pas à follow la chaîne et activer les notifications !",
+    "enabled": true
+  }
+}
